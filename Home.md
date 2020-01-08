@@ -5,5 +5,12 @@
 
 ##
 
-#### Markdown Editor: [Stackedit.io](https://stackedit.io/app#)
-#### Markdown 사용방법: [#Github](https://gist.github.com/ihoneymon/652be052a0727ad59601) [#Blog](https://heropy.blog/2017/09/30/markdown/)
+### 알아두면 유용한 사이트
+
+ f1/10 공식 사이트: [# f1tenth.org](f1tenth.org)
+
+ ROS 공식 사이트: [# ROS.org](ros.org) [# ROS 한국어 위키](http://wiki.ros.org/ko)
+
+ Markdown Editor: [# Stackedit.io](https://stackedit.io/app#)
+
+ Markdown 사용방법: [# Github](https://gist.github.com/ihoneymon/652be052a0727ad59601) [# Blog](https://heropy.blog/2017/09/30/markdown/)
