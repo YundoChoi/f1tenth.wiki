@@ -2,7 +2,7 @@
 ## 1.ROS란?
 ROS는 로봇용 오픈소스 [메타운영체제](https://github.com/YundoChoi/f1tenth/wiki/%EB%A9%94%ED%83%80%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C)이다. ROS는 일반 [운영체제](https://github.com/YundoChoi/f1tenth/wiki/운영체제)에서 제공하는 하드웨어 추상화, 저수준 기기 제어, 빈번히 사용되는 기능이 구현되어 있으며, 프로세스간 메시지 전달, 패키지 관리 기능 등을 제공한다. 
 
-즉, ROS는 윈도우, 리눅스와 같은 기존의 운영체제가 아니며, 기존운영체제에 추가적인 설치를 수행한다. 그러므로 기존운영체제에서 사용하던 스케줄링, 파일 시스템, 프로세스 관리 등을 사용할 수 있다. 이러한 컨셉을 [미들웨어](https://github.com/YundoChoi/f1tenth/wiki/%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4) 또는 [소프트웨어 프레임워크](https://github.com/YundoChoi/f1tenth/wiki/소프트웨어_프레임워크)라고 한다. 
+즉, ROS는 윈도우, 리눅스와 같은 기존의 운영체제가 아니며, 기존운영체제에 추가적인 설치를 수행한다. 그러므로 기존운영체제에서 사용하던 스케줄링, 파일 시스템, 프로세스 관리 등을 사용할 수 있다. 이러한 컨셉을 [미들웨어](https://github.com/YundoChoi/f1tenth/wiki/%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4) 또는 [소프트웨어 프레임워크](https://github.com/YundoChoi/f1tenth/wiki/소프트웨어-프레임워크)라고 한다. 
 
 ROS는 메타운영체제 기반으로 다양한 응용패키지개발, 관리, 제공 기능을 제공하고 있다.
 
