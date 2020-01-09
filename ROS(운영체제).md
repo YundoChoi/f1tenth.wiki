@@ -19,3 +19,21 @@ ROS는 메타운영체제 기반으로 다양한 응용패키지개발, 관리, 
 * **API 형태**: ROS는 API를 불러와 자신이 사용하던 코드를 쉽게 적용 가능하다.
 
 * **복수의 프로그래밍 지원**: ROS는 다양한 언어를 지원한다. (Python, C++, Lisp, Java, C#, Lua, Ruby 등)
+
+## 4.ROS를 사용가능한 운영체제
+**기본적으로 Ubuntu, OS X에서 구동하는것을 추천한다.**
+
+지원가능한 운영체제
+
+- Ubuntu
+- OS X
+- Windows
+- Fedora
+- Gentoo
+- OpenSUSE
+- Debian
+- Arch Linux
+- QNX Realtime OS
+- Android, iOS(부분적 사용가능)
+
+OS를 탑재 할 수 없는 마이크로 컨트롤러 유닛(MCU)의 경우, 시리얼 통신, 블루투스, LAN 경유로 통신할 수 있는 라이브러리를 제공한다.
