@@ -1,6 +1,6 @@
 # ROS/설치
 ## 1. 준비물
-* VT-d, Hyper-V 지원 컴퓨터(Intel Core 1세대 이상)
+* 가상화기술을 지원하는 CPU를 탑재한 컴퓨터 ex) Intel i3 프로세서, AMD R3 프로세서 이상
 
 * Windows 10 64bit
 
