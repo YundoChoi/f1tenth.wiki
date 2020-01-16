@@ -1,5 +1,6 @@
 # ROS/설치
-## 1. 준비물
+## VirtualBox 기준
+### 1. 준비물
 * 가상화기술을 지원하는 CPU를 탑재한 컴퓨터 ex) Intel i3 프로세서, AMD R3 프로세서 이상
 
 * Windows 10 64bit
@@ -8,14 +9,18 @@
 
 * [Ubuntu 16.04.6 LTS (Xenial Xerus)](http://mirror.kakao.com/ubuntu-releases/xenial/)
 
-## 2. VirtualBox 설치
+### 2. VirtualBox 설치
 
 Link: [VirtualBox 설치](https://extrememanual.net/7184)
 
-## 3. Ubuntu 16.04.6 LTS 설치
+### 3. Ubuntu 16.04.6 LTS 설치
 
 Link: [Ubuntu 설치](https://extrememanual.net/7223)
 
-## 4. ROS 설치
+### 4. ROS 설치
 
 Link: [ROS 설치](https://robertchoi.gitbook.io/ros/untitled-1)
+
+### 4-1. ROS 빠른 설치
+
+Link: [ROS 빠른 설치](https://zygn.github.io/gnu/ros)
