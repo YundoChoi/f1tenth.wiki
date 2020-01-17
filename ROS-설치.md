@@ -21,6 +21,6 @@ Link: [Ubuntu 설치](https://extrememanual.net/7223)
 
 Link: [ROS 설치](https://robertchoi.gitbook.io/ros/untitled-1)
 
-### 4-1. ROS 빠른 설치
+### 4-1. ROS 빠른 설치 (Recommended)
 
 Link: [ROS 빠른 설치](https://zygn.github.io/gnu/ros_install)
