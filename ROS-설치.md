@@ -24,3 +24,22 @@ Link: [ROS 설치](https://robertchoi.gitbook.io/ros/untitled-1)
 ### 4-1. ROS 빠른 설치 (Recommended)
 
 Link: [ROS 빠른 설치](https://zygn.github.io/gnu/ros_install)
+
+
+## Raspberry Pi 기준
+
+### 1. 준비물
+
+* Raspberry Pi
+* Micro SD Card
+* USB SD Card Reader
+
+### 2. Ubiquity Robotics Downloads
+
+Link: [ROS 이미지 다운로드](https://downloads.ubiquityrobotics.com/pi.html)
+
+### 3. Flash
+
+Link: [etcher 다운로드](https://www.balena.io/etcher/)
+
+### 4. 실행
